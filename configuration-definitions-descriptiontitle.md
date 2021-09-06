@@ -18,8 +18,8 @@ You may optionally include a Markdown Title to demarcate this particular section
 
 | Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                       |
 | :---------------------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [headingLevel](#headinglevel) | `number` | Optional | cannot be null | [Configuration](configuration-definitions-descriptiontitle-properties-headinglevel.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/headingLevel") |
-| [value](#value)               | `string` | Required | cannot be null | [Configuration](configuration-definitions-descriptiontitle-properties-value.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/value")               |
+| [headingLevel](#headinglevel) | `number` | Optional | cannot be null | [Configuration](configuration-definitions-descriptiontitle-properties-headinglevel "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/headingLevel") |
+| [value](#value)               | `string` | Required | cannot be null | [Configuration](configuration-definitions-descriptiontitle-properties-value "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/value")               |
 
 ## headingLevel
 
@@ -34,7 +34,7 @@ in Markdown format.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-descriptiontitle-properties-headinglevel.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/headingLevel")
+*   defined in: [Configuration](configuration-definitions-descriptiontitle-properties-headinglevel "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/headingLevel")
 
 ### headingLevel Type
 
@@ -66,7 +66,7 @@ The value of the included title.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-descriptiontitle-properties-value.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/value")
+*   defined in: [Configuration](configuration-definitions-descriptiontitle-properties-value "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/value")
 
 ### value Type
 

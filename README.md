@@ -2,15 +2,15 @@
 
 ## Top-level Schemas
 
-*   [Configuration](./configuration.md "The Configuration file for the OpenAPI Merge CLI Tool") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts`
+*   [Configuration](./configuration "The Configuration file for the OpenAPI Merge CLI Tool") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts`
 
 ## Other Schemas
 
 ### Objects
 
-*   [ConfigurationInputFromFile](./configuration-definitions-configurationinputfromfile.md "A single Configuration input from a File") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile`
+*   [ConfigurationInputFromFile](./configuration-definitions-configurationinputfromfile "A single Configuration input from a File") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile`
 
-*   [ConfigurationInputFromUrl](./configuration-definitions-configurationinputfromurl.md "A single Configuration input from a URL") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl`
+*   [ConfigurationInputFromUrl](./configuration-definitions-configurationinputfromurl "A single Configuration input from a URL") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl`
 
 *   [DescriptionMergeBehaviour](./configuration-definitions-descriptionmergebehaviour) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionMergeBehaviour`
 
@@ -22,27 +22,27 @@
 
 ### Arrays
 
-*   [excludeTags](./configuration-definitions-operationselection-properties-excludetags.md "Any Operation that has any one of these tags will be excluded from the final result") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags`
+*   [excludeTags](./configuration-definitions-operationselection-properties-excludetags "Any Operation that has any one of these tags will be excluded from the final result") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags`
 
-*   [excludeTags](./configuration-definitions-operationselection-properties-excludetags.md "Any Operation that has any one of these tags will be excluded from the final result") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags`
+*   [excludeTags](./configuration-definitions-operationselection-properties-excludetags "Any Operation that has any one of these tags will be excluded from the final result") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags`
 
-*   [excludeTags](./configuration-definitions-operationselection-properties-excludetags.md "Any Operation that has any one of these tags will be excluded from the final result") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags`
+*   [excludeTags](./configuration-definitions-operationselection-properties-excludetags "Any Operation that has any one of these tags will be excluded from the final result") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags`
 
-*   [excludeTags](./configuration-definitions-operationselection-properties-excludetags.md "Any Operation that has any one of these tags will be excluded from the final result") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags`
+*   [excludeTags](./configuration-definitions-operationselection-properties-excludetags "Any Operation that has any one of these tags will be excluded from the final result") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags`
 
-*   [excludeTags](./configuration-definitions-operationselection-properties-excludetags.md "Any Operation that has any one of these tags will be excluded from the final result") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags`
+*   [excludeTags](./configuration-definitions-operationselection-properties-excludetags "Any Operation that has any one of these tags will be excluded from the final result") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags`
 
-*   [includeTags](./configuration-definitions-operationselection-properties-includetags.md "Only Operatinos that have these tags will be taken from this OpenAPI file") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags`
+*   [includeTags](./configuration-definitions-operationselection-properties-includetags "Only Operatinos that have these tags will be taken from this OpenAPI file") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags`
 
-*   [includeTags](./configuration-definitions-operationselection-properties-includetags.md "Only Operatinos that have these tags will be taken from this OpenAPI file") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags`
+*   [includeTags](./configuration-definitions-operationselection-properties-includetags "Only Operatinos that have these tags will be taken from this OpenAPI file") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags`
 
-*   [includeTags](./configuration-definitions-operationselection-properties-includetags.md "Only Operatinos that have these tags will be taken from this OpenAPI file") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags`
+*   [includeTags](./configuration-definitions-operationselection-properties-includetags "Only Operatinos that have these tags will be taken from this OpenAPI file") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags`
 
-*   [includeTags](./configuration-definitions-operationselection-properties-includetags.md "Only Operatinos that have these tags will be taken from this OpenAPI file") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags`
+*   [includeTags](./configuration-definitions-operationselection-properties-includetags "Only Operatinos that have these tags will be taken from this OpenAPI file") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags`
 
-*   [includeTags](./configuration-definitions-operationselection-properties-includetags.md "Only Operatinos that have these tags will be taken from this OpenAPI file") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags`
+*   [includeTags](./configuration-definitions-operationselection-properties-includetags "Only Operatinos that have these tags will be taken from this OpenAPI file") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags`
 
-*   [inputs](./configuration-properties-inputs.md "The input items for the merge algorithm") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs`
+*   [inputs](./configuration-properties-inputs "The input items for the merge algorithm") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs`
 
 ## Version Note
 

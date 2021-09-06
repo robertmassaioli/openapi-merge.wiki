@@ -16,6 +16,6 @@ merged type ([Details](configuration-properties-inputs-items))
 
 any of
 
-*   [ConfigurationInputFromFile](configuration-definitions-configurationinputfromfile.md "check type definition")
+*   [ConfigurationInputFromFile](configuration-definitions-configurationinputfromfile "check type definition")
 
-*   [ConfigurationInputFromUrl](configuration-definitions-configurationinputfromurl.md "check type definition")
+*   [ConfigurationInputFromUrl](configuration-definitions-configurationinputfromurl "check type definition")
