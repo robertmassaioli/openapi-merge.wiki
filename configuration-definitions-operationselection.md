@@ -12,7 +12,7 @@ Choose which OpenAPI Operations should be included from this input.
 
 ## operationSelection Type
 
-`object` ([OperationSelection](configuration-definitions-operationselection.md))
+`object` ([OperationSelection](configuration-definitions-operationselection))
 
 # operationSelection Properties
 

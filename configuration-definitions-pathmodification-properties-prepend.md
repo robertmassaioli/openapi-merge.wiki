@@ -12,7 +12,7 @@ Append these characters to the start of the paths for this input. Will run after
 
 ## prepend Type
 
-`string` ([prepend](configuration-definitions-pathmodification-properties-prepend.md))
+`string` ([prepend](configuration-definitions-pathmodification-properties-prepend))
 
 ## prepend Constraints
 

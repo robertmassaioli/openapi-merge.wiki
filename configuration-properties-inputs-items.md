@@ -12,7 +12,7 @@ https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merg
 
 ## items Type
 
-merged type ([Details](configuration-properties-inputs-items.md))
+merged type ([Details](configuration-properties-inputs-items))
 
 any of
 

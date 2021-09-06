@@ -12,7 +12,7 @@ The path to the input OpenAPI Schema that will be merged.
 
 ## inputFile Type
 
-`string` ([inputFile](configuration-definitions-configurationinputfromfile-properties-inputfile.md))
+`string` ([inputFile](configuration-definitions-configurationinputfromfile-properties-inputfile))
 
 ## inputFile Constraints
 

@@ -13,7 +13,7 @@ in Markdown format.
 
 ## headingLevel Type
 
-`number` ([headingLevel](configuration-definitions-descriptiontitle-properties-headinglevel.md))
+`number` ([headingLevel](configuration-definitions-descriptiontitle-properties-headinglevel))
 
 ## headingLevel Constraints
 

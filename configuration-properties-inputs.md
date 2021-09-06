@@ -12,7 +12,7 @@ The input items for the merge algorithm. You must provide at least one.
 
 ## inputs Type
 
-an array of merged types ([Details](configuration-properties-inputs-items.md))
+an array of merged types ([Details](configuration-properties-inputs-items))
 
 ## inputs Constraints
 

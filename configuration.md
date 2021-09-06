@@ -12,7 +12,7 @@ The Configuration file for the OpenAPI Merge CLI Tool.
 
 ## Configuration Type
 
-`object` ([Configuration](configuration.md))
+`object` ([Configuration](configuration))
 
 # Configuration Properties
 
@@ -29,7 +29,7 @@ The input items for the merge algorithm. You must provide at least one.
 
 *   is required
 
-*   Type: an array of merged types ([Details](configuration-properties-inputs-items.md))
+*   Type: an array of merged types ([Details](configuration-properties-inputs-items))
 
 *   cannot be null
 
@@ -37,7 +37,7 @@ The input items for the merge algorithm. You must provide at least one.
 
 ### inputs Type
 
-an array of merged types ([Details](configuration-properties-inputs-items.md))
+an array of merged types ([Details](configuration-properties-inputs-items))
 
 ### inputs Constraints
 
@@ -52,7 +52,7 @@ in YAML format, otherwise, it will be output in JSON format.
 
 *   is required
 
-*   Type: `string` ([output](configuration-properties-output.md))
+*   Type: `string` ([output](configuration-properties-output))
 
 *   cannot be null
 
@@ -60,7 +60,7 @@ in YAML format, otherwise, it will be output in JSON format.
 
 ### output Type
 
-`string` ([output](configuration-properties-output.md))
+`string` ([output](configuration-properties-output))
 
 ### output Constraints
 
@@ -93,7 +93,7 @@ into the final resulting OpenAPI file
 
 *   is optional
 
-*   Type: `object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour.md))
+*   Type: `object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
 
 *   cannot be null
 
@@ -101,7 +101,7 @@ into the final resulting OpenAPI file
 
 #### description Type
 
-`object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour.md))
+`object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
 
 ### disputePrefix
 
@@ -111,7 +111,7 @@ The prefix that will be used in the event of a conflict of two definition names.
 
 *   is optional
 
-*   Type: `string` ([disputePrefix](configuration-definitions-configurationinputfromfile-properties-disputeprefix.md))
+*   Type: `string` ([disputePrefix](configuration-definitions-configurationinputfromfile-properties-disputeprefix))
 
 *   cannot be null
 
@@ -119,7 +119,7 @@ The prefix that will be used in the event of a conflict of two definition names.
 
 #### disputePrefix Type
 
-`string` ([disputePrefix](configuration-definitions-configurationinputfromfile-properties-disputeprefix.md))
+`string` ([disputePrefix](configuration-definitions-configurationinputfromfile-properties-disputeprefix))
 
 #### disputePrefix Constraints
 
@@ -133,7 +133,7 @@ The path to the input OpenAPI Schema that will be merged.
 
 *   is required
 
-*   Type: `string` ([inputFile](configuration-definitions-configurationinputfromfile-properties-inputfile.md))
+*   Type: `string` ([inputFile](configuration-definitions-configurationinputfromfile-properties-inputfile))
 
 *   cannot be null
 
@@ -141,7 +141,7 @@ The path to the input OpenAPI Schema that will be merged.
 
 #### inputFile Type
 
-`string` ([inputFile](configuration-definitions-configurationinputfromfile-properties-inputfile.md))
+`string` ([inputFile](configuration-definitions-configurationinputfromfile-properties-inputfile))
 
 #### inputFile Constraints
 
@@ -155,7 +155,7 @@ Choose which OpenAPI Operations should be included from this input.
 
 *   is optional
 
-*   Type: `object` ([OperationSelection](configuration-definitions-operationselection.md))
+*   Type: `object` ([OperationSelection](configuration-definitions-operationselection))
 
 *   cannot be null
 
@@ -163,7 +163,7 @@ Choose which OpenAPI Operations should be included from this input.
 
 #### operationSelection Type
 
-`object` ([OperationSelection](configuration-definitions-operationselection.md))
+`object` ([OperationSelection](configuration-definitions-operationselection))
 
 ### pathModification
 
@@ -173,7 +173,7 @@ For this input, you can perform these modifications to its paths elements.
 
 *   is optional
 
-*   Type: `object` ([PathModification](configuration-definitions-pathmodification.md))
+*   Type: `object` ([PathModification](configuration-definitions-pathmodification))
 
 *   cannot be null
 
@@ -181,7 +181,7 @@ For this input, you can perform these modifications to its paths elements.
 
 #### pathModification Type
 
-`object` ([PathModification](configuration-definitions-pathmodification.md))
+`object` ([PathModification](configuration-definitions-pathmodification))
 
 ## Definitions group ConfigurationInputFromUrl
 
@@ -208,7 +208,7 @@ into the final resulting OpenAPI file
 
 *   is optional
 
-*   Type: `object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour.md))
+*   Type: `object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
 
 *   cannot be null
 
@@ -216,7 +216,7 @@ into the final resulting OpenAPI file
 
 #### description Type
 
-`object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour.md))
+`object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
 
 ### disputePrefix
 
@@ -226,7 +226,7 @@ The prefix that will be used in the event of a conflict of two definition names.
 
 *   is optional
 
-*   Type: `string` ([disputePrefix](configuration-definitions-configurationinputfromurl-properties-disputeprefix.md))
+*   Type: `string` ([disputePrefix](configuration-definitions-configurationinputfromurl-properties-disputeprefix))
 
 *   cannot be null
 
@@ -234,7 +234,7 @@ The prefix that will be used in the event of a conflict of two definition names.
 
 #### disputePrefix Type
 
-`string` ([disputePrefix](configuration-definitions-configurationinputfromurl-properties-disputeprefix.md))
+`string` ([disputePrefix](configuration-definitions-configurationinputfromurl-properties-disputeprefix))
 
 #### disputePrefix Constraints
 
@@ -248,7 +248,7 @@ The input url that we should load our configuration file from.
 
 *   is required
 
-*   Type: `string` ([inputURL](configuration-definitions-configurationinputfromurl-properties-inputurl.md))
+*   Type: `string` ([inputURL](configuration-definitions-configurationinputfromurl-properties-inputurl))
 
 *   cannot be null
 
@@ -256,7 +256,7 @@ The input url that we should load our configuration file from.
 
 #### inputURL Type
 
-`string` ([inputURL](configuration-definitions-configurationinputfromurl-properties-inputurl.md))
+`string` ([inputURL](configuration-definitions-configurationinputfromurl-properties-inputurl))
 
 #### inputURL Constraints
 
@@ -278,7 +278,7 @@ Choose which OpenAPI Operations should be included from this input.
 
 *   is optional
 
-*   Type: `object` ([OperationSelection](configuration-definitions-operationselection.md))
+*   Type: `object` ([OperationSelection](configuration-definitions-operationselection))
 
 *   cannot be null
 
@@ -286,7 +286,7 @@ Choose which OpenAPI Operations should be included from this input.
 
 #### operationSelection Type
 
-`object` ([OperationSelection](configuration-definitions-operationselection.md))
+`object` ([OperationSelection](configuration-definitions-operationselection))
 
 ### pathModification
 
@@ -296,7 +296,7 @@ For this input, you can perform these modifications to its paths elements.
 
 *   is optional
 
-*   Type: `object` ([PathModification](configuration-definitions-pathmodification.md))
+*   Type: `object` ([PathModification](configuration-definitions-pathmodification))
 
 *   cannot be null
 
@@ -304,7 +304,7 @@ For this input, you can perform these modifications to its paths elements.
 
 #### pathModification Type
 
-`object` ([PathModification](configuration-definitions-pathmodification.md))
+`object` ([PathModification](configuration-definitions-pathmodification))
 
 ## Definitions group DescriptionMergeBehaviour
 
@@ -327,7 +327,7 @@ Wether or not the description for this OpenAPI file will be merged into the desc
 
 *   is required
 
-*   Type: `boolean` ([append](configuration-definitions-descriptionmergebehaviour-properties-append.md))
+*   Type: `boolean` ([append](configuration-definitions-descriptionmergebehaviour-properties-append))
 
 *   cannot be null
 
@@ -335,7 +335,7 @@ Wether or not the description for this OpenAPI file will be merged into the desc
 
 #### append Type
 
-`boolean` ([append](configuration-definitions-descriptionmergebehaviour-properties-append.md))
+`boolean` ([append](configuration-definitions-descriptionmergebehaviour-properties-append))
 
 ### title
 
@@ -345,7 +345,7 @@ You may optionally include a Markdown Title to demarcate this particular section
 
 *   is optional
 
-*   Type: `object` ([DescriptionTitle](configuration-definitions-descriptiontitle.md))
+*   Type: `object` ([DescriptionTitle](configuration-definitions-descriptiontitle))
 
 *   cannot be null
 
@@ -353,7 +353,7 @@ You may optionally include a Markdown Title to demarcate this particular section
 
 #### title Type
 
-`object` ([DescriptionTitle](configuration-definitions-descriptiontitle.md))
+`object` ([DescriptionTitle](configuration-definitions-descriptiontitle))
 
 ## Definitions group DescriptionTitle
 
@@ -377,7 +377,7 @@ in Markdown format.
 
 *   is optional
 
-*   Type: `number` ([headingLevel](configuration-definitions-descriptiontitle-properties-headinglevel.md))
+*   Type: `number` ([headingLevel](configuration-definitions-descriptiontitle-properties-headinglevel))
 
 *   cannot be null
 
@@ -385,7 +385,7 @@ in Markdown format.
 
 #### headingLevel Type
 
-`number` ([headingLevel](configuration-definitions-descriptiontitle-properties-headinglevel.md))
+`number` ([headingLevel](configuration-definitions-descriptiontitle-properties-headinglevel))
 
 #### headingLevel Constraints
 
@@ -409,7 +409,7 @@ The value of the included title.
 
 *   is required
 
-*   Type: `string` ([value](configuration-definitions-descriptiontitle-properties-value.md))
+*   Type: `string` ([value](configuration-definitions-descriptiontitle-properties-value))
 
 *   cannot be null
 
@@ -417,7 +417,7 @@ The value of the included title.
 
 #### value Type
 
-`string` ([value](configuration-definitions-descriptiontitle-properties-value.md))
+`string` ([value](configuration-definitions-descriptiontitle-properties-value))
 
 #### value Constraints
 
@@ -495,7 +495,7 @@ Append these characters to the start of the paths for this input. Will run after
 
 *   is optional
 
-*   Type: `string` ([prepend](configuration-definitions-pathmodification-properties-prepend.md))
+*   Type: `string` ([prepend](configuration-definitions-pathmodification-properties-prepend))
 
 *   cannot be null
 
@@ -503,7 +503,7 @@ Append these characters to the start of the paths for this input. Will run after
 
 #### prepend Type
 
-`string` ([prepend](configuration-definitions-pathmodification-properties-prepend.md))
+`string` ([prepend](configuration-definitions-pathmodification-properties-prepend))
 
 #### prepend Constraints
 
@@ -517,7 +517,7 @@ If a path starts with these characters, then stip them from the beginning of the
 
 *   is optional
 
-*   Type: `string` ([stripStart](configuration-definitions-pathmodification-properties-stripstart.md))
+*   Type: `string` ([stripStart](configuration-definitions-pathmodification-properties-stripstart))
 
 *   cannot be null
 
@@ -525,7 +525,7 @@ If a path starts with these characters, then stip them from the beginning of the
 
 #### stripStart Type
 
-`string` ([stripStart](configuration-definitions-pathmodification-properties-stripstart.md))
+`string` ([stripStart](configuration-definitions-pathmodification-properties-stripstart))
 
 #### stripStart Constraints
 

@@ -12,7 +12,7 @@ A single Configuration input from a URL
 
 ## 1 Type
 
-`object` ([ConfigurationInputFromUrl](configuration-definitions-configurationinputfromurl.md))
+`object` ([ConfigurationInputFromUrl](configuration-definitions-configurationinputfromurl))
 
 # 1 Properties
 
@@ -33,7 +33,7 @@ into the final resulting OpenAPI file
 
 *   is optional
 
-*   Type: `object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour.md))
+*   Type: `object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
 
 *   cannot be null
 
@@ -41,7 +41,7 @@ into the final resulting OpenAPI file
 
 ### description Type
 
-`object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour.md))
+`object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
 
 ## disputePrefix
 
@@ -51,7 +51,7 @@ The prefix that will be used in the event of a conflict of two definition names.
 
 *   is optional
 
-*   Type: `string` ([disputePrefix](configuration-definitions-configurationinputfromurl-properties-disputeprefix.md))
+*   Type: `string` ([disputePrefix](configuration-definitions-configurationinputfromurl-properties-disputeprefix))
 
 *   cannot be null
 
@@ -59,7 +59,7 @@ The prefix that will be used in the event of a conflict of two definition names.
 
 ### disputePrefix Type
 
-`string` ([disputePrefix](configuration-definitions-configurationinputfromurl-properties-disputeprefix.md))
+`string` ([disputePrefix](configuration-definitions-configurationinputfromurl-properties-disputeprefix))
 
 ### disputePrefix Constraints
 
@@ -73,7 +73,7 @@ The input url that we should load our configuration file from.
 
 *   is required
 
-*   Type: `string` ([inputURL](configuration-definitions-configurationinputfromurl-properties-inputurl.md))
+*   Type: `string` ([inputURL](configuration-definitions-configurationinputfromurl-properties-inputurl))
 
 *   cannot be null
 
@@ -81,7 +81,7 @@ The input url that we should load our configuration file from.
 
 ### inputURL Type
 
-`string` ([inputURL](configuration-definitions-configurationinputfromurl-properties-inputurl.md))
+`string` ([inputURL](configuration-definitions-configurationinputfromurl-properties-inputurl))
 
 ### inputURL Constraints
 
@@ -103,7 +103,7 @@ Choose which OpenAPI Operations should be included from this input.
 
 *   is optional
 
-*   Type: `object` ([OperationSelection](configuration-definitions-operationselection.md))
+*   Type: `object` ([OperationSelection](configuration-definitions-operationselection))
 
 *   cannot be null
 
@@ -111,7 +111,7 @@ Choose which OpenAPI Operations should be included from this input.
 
 ### operationSelection Type
 
-`object` ([OperationSelection](configuration-definitions-operationselection.md))
+`object` ([OperationSelection](configuration-definitions-operationselection))
 
 ## pathModification
 
@@ -121,7 +121,7 @@ For this input, you can perform these modifications to its paths elements.
 
 *   is optional
 
-*   Type: `object` ([PathModification](configuration-definitions-pathmodification.md))
+*   Type: `object` ([PathModification](configuration-definitions-pathmodification))
 
 *   cannot be null
 
@@ -129,4 +129,4 @@ For this input, you can perform these modifications to its paths elements.
 
 ### pathModification Type
 
-`object` ([PathModification](configuration-definitions-pathmodification.md))
+`object` ([PathModification](configuration-definitions-pathmodification))

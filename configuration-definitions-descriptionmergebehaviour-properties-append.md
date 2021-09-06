@@ -12,4 +12,4 @@ Wether or not the description for this OpenAPI file will be merged into the desc
 
 ## append Type
 
-`boolean` ([append](configuration-definitions-descriptionmergebehaviour-properties-append.md))
+`boolean` ([append](configuration-definitions-descriptionmergebehaviour-properties-append))

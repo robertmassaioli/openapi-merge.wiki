@@ -12,13 +12,13 @@
 
 *   [ConfigurationInputFromUrl](./configuration-definitions-configurationinputfromurl.md "A single Configuration input from a URL") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl`
 
-*   [DescriptionMergeBehaviour](./configuration-definitions-descriptionmergebehaviour.md) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionMergeBehaviour`
+*   [DescriptionMergeBehaviour](./configuration-definitions-descriptionmergebehaviour) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionMergeBehaviour`
 
-*   [DescriptionTitle](./configuration-definitions-descriptiontitle.md) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle`
+*   [DescriptionTitle](./configuration-definitions-descriptiontitle) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle`
 
-*   [OperationSelection](./configuration-definitions-operationselection.md) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection`
+*   [OperationSelection](./configuration-definitions-operationselection) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection`
 
-*   [PathModification](./configuration-definitions-pathmodification.md) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification`
+*   [PathModification](./configuration-definitions-pathmodification) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification`
 
 ### Arrays
 

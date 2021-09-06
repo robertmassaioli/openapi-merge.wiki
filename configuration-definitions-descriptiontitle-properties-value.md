@@ -12,7 +12,7 @@ The value of the included title.
 
 ## value Type
 
-`string` ([value](configuration-definitions-descriptiontitle-properties-value.md))
+`string` ([value](configuration-definitions-descriptiontitle-properties-value))
 
 ## value Constraints
 

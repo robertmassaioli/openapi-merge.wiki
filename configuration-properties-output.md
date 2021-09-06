@@ -13,7 +13,7 @@ in YAML format, otherwise, it will be output in JSON format.
 
 ## output Type
 
-`string` ([output](configuration-properties-output.md))
+`string` ([output](configuration-properties-output))
 
 ## output Constraints
 

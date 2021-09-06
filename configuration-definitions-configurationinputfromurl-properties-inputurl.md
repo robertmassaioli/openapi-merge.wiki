@@ -12,7 +12,7 @@ The input url that we should load our configuration file from.
 
 ## inputURL Type
 
-`string` ([inputURL](configuration-definitions-configurationinputfromurl-properties-inputurl.md))
+`string` ([inputURL](configuration-definitions-configurationinputfromurl-properties-inputurl))
 
 ## inputURL Constraints
 

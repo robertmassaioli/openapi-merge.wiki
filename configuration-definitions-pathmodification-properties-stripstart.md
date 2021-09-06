@@ -12,7 +12,7 @@ If a path starts with these characters, then stip them from the beginning of the
 
 ## stripStart Type
 
-`string` ([stripStart](configuration-definitions-pathmodification-properties-stripstart.md))
+`string` ([stripStart](configuration-definitions-pathmodification-properties-stripstart))
 
 ## stripStart Constraints
 

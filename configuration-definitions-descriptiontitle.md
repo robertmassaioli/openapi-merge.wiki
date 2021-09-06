@@ -12,7 +12,7 @@ You may optionally include a Markdown Title to demarcate this particular section
 
 ## title Type
 
-`object` ([DescriptionTitle](configuration-definitions-descriptiontitle.md))
+`object` ([DescriptionTitle](configuration-definitions-descriptiontitle))
 
 # title Properties
 
@@ -30,7 +30,7 @@ in Markdown format.
 
 *   is optional
 
-*   Type: `number` ([headingLevel](configuration-definitions-descriptiontitle-properties-headinglevel.md))
+*   Type: `number` ([headingLevel](configuration-definitions-descriptiontitle-properties-headinglevel))
 
 *   cannot be null
 
@@ -38,7 +38,7 @@ in Markdown format.
 
 ### headingLevel Type
 
-`number` ([headingLevel](configuration-definitions-descriptiontitle-properties-headinglevel.md))
+`number` ([headingLevel](configuration-definitions-descriptiontitle-properties-headinglevel))
 
 ### headingLevel Constraints
 
@@ -62,7 +62,7 @@ The value of the included title.
 
 *   is required
 
-*   Type: `string` ([value](configuration-definitions-descriptiontitle-properties-value.md))
+*   Type: `string` ([value](configuration-definitions-descriptiontitle-properties-value))
 
 *   cannot be null
 
@@ -70,7 +70,7 @@ The value of the included title.
 
 ### value Type
 
-`string` ([value](configuration-definitions-descriptiontitle-properties-value.md))
+`string` ([value](configuration-definitions-descriptiontitle-properties-value))
 
 ### value Constraints
 

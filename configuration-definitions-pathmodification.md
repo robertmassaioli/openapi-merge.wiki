@@ -12,7 +12,7 @@ For this input, you can perform these modifications to its paths elements.
 
 ## pathModification Type
 
-`object` ([PathModification](configuration-definitions-pathmodification.md))
+`object` ([PathModification](configuration-definitions-pathmodification))
 
 # pathModification Properties
 
@@ -29,7 +29,7 @@ Append these characters to the start of the paths for this input. Will run after
 
 *   is optional
 
-*   Type: `string` ([prepend](configuration-definitions-pathmodification-properties-prepend.md))
+*   Type: `string` ([prepend](configuration-definitions-pathmodification-properties-prepend))
 
 *   cannot be null
 
@@ -37,7 +37,7 @@ Append these characters to the start of the paths for this input. Will run after
 
 ### prepend Type
 
-`string` ([prepend](configuration-definitions-pathmodification-properties-prepend.md))
+`string` ([prepend](configuration-definitions-pathmodification-properties-prepend))
 
 ### prepend Constraints
 
@@ -51,7 +51,7 @@ If a path starts with these characters, then stip them from the beginning of the
 
 *   is optional
 
-*   Type: `string` ([stripStart](configuration-definitions-pathmodification-properties-stripstart.md))
+*   Type: `string` ([stripStart](configuration-definitions-pathmodification-properties-stripstart))
 
 *   cannot be null
 
@@ -59,7 +59,7 @@ If a path starts with these characters, then stip them from the beginning of the
 
 ### stripStart Type
 
-`string` ([stripStart](configuration-definitions-pathmodification-properties-stripstart.md))
+`string` ([stripStart](configuration-definitions-pathmodification-properties-stripstart))
 
 ### stripStart Constraints
 

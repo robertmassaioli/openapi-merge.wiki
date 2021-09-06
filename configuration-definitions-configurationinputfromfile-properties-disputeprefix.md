@@ -12,7 +12,7 @@ The prefix that will be used in the event of a conflict of two definition names.
 
 ## disputePrefix Type
 
-`string` ([disputePrefix](configuration-definitions-configurationinputfromfile-properties-disputeprefix.md))
+`string` ([disputePrefix](configuration-definitions-configurationinputfromfile-properties-disputeprefix))
 
 ## disputePrefix Constraints
 

@@ -13,7 +13,7 @@ into the final resulting OpenAPI file
 
 ## description Type
 
-`object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour.md))
+`object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
 
 # description Properties
 
@@ -30,7 +30,7 @@ Wether or not the description for this OpenAPI file will be merged into the desc
 
 *   is required
 
-*   Type: `boolean` ([append](configuration-definitions-descriptionmergebehaviour-properties-append.md))
+*   Type: `boolean` ([append](configuration-definitions-descriptionmergebehaviour-properties-append))
 
 *   cannot be null
 
@@ -38,7 +38,7 @@ Wether or not the description for this OpenAPI file will be merged into the desc
 
 ### append Type
 
-`boolean` ([append](configuration-definitions-descriptionmergebehaviour-properties-append.md))
+`boolean` ([append](configuration-definitions-descriptionmergebehaviour-properties-append))
 
 ## title
 
@@ -48,7 +48,7 @@ You may optionally include a Markdown Title to demarcate this particular section
 
 *   is optional
 
-*   Type: `object` ([DescriptionTitle](configuration-definitions-descriptiontitle.md))
+*   Type: `object` ([DescriptionTitle](configuration-definitions-descriptiontitle))
 
 *   cannot be null
 
@@ -56,4 +56,4 @@ You may optionally include a Markdown Title to demarcate this particular section
 
 ### title Type
 
-`object` ([DescriptionTitle](configuration-definitions-descriptiontitle.md))
+`object` ([DescriptionTitle](configuration-definitions-descriptiontitle))

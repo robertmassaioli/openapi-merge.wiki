@@ -12,7 +12,7 @@ A single Configuration input from a File.
 
 ## 0 Type
 
-`object` ([ConfigurationInputFromFile](configuration-definitions-configurationinputfromfile.md))
+`object` ([ConfigurationInputFromFile](configuration-definitions-configurationinputfromfile))
 
 # 0 Properties
 
@@ -33,7 +33,7 @@ into the final resulting OpenAPI file
 
 *   is optional
 
-*   Type: `object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour.md))
+*   Type: `object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
 
 *   cannot be null
 
@@ -41,7 +41,7 @@ into the final resulting OpenAPI file
 
 ### description Type
 
-`object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour.md))
+`object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
 
 ## disputePrefix
 
@@ -51,7 +51,7 @@ The prefix that will be used in the event of a conflict of two definition names.
 
 *   is optional
 
-*   Type: `string` ([disputePrefix](configuration-definitions-configurationinputfromfile-properties-disputeprefix.md))
+*   Type: `string` ([disputePrefix](configuration-definitions-configurationinputfromfile-properties-disputeprefix))
 
 *   cannot be null
 
@@ -59,7 +59,7 @@ The prefix that will be used in the event of a conflict of two definition names.
 
 ### disputePrefix Type
 
-`string` ([disputePrefix](configuration-definitions-configurationinputfromfile-properties-disputeprefix.md))
+`string` ([disputePrefix](configuration-definitions-configurationinputfromfile-properties-disputeprefix))
 
 ### disputePrefix Constraints
 
@@ -73,7 +73,7 @@ The path to the input OpenAPI Schema that will be merged.
 
 *   is required
 
-*   Type: `string` ([inputFile](configuration-definitions-configurationinputfromfile-properties-inputfile.md))
+*   Type: `string` ([inputFile](configuration-definitions-configurationinputfromfile-properties-inputfile))
 
 *   cannot be null
 
@@ -81,7 +81,7 @@ The path to the input OpenAPI Schema that will be merged.
 
 ### inputFile Type
 
-`string` ([inputFile](configuration-definitions-configurationinputfromfile-properties-inputfile.md))
+`string` ([inputFile](configuration-definitions-configurationinputfromfile-properties-inputfile))
 
 ### inputFile Constraints
 
@@ -95,7 +95,7 @@ Choose which OpenAPI Operations should be included from this input.
 
 *   is optional
 
-*   Type: `object` ([OperationSelection](configuration-definitions-operationselection.md))
+*   Type: `object` ([OperationSelection](configuration-definitions-operationselection))
 
 *   cannot be null
 
@@ -103,7 +103,7 @@ Choose which OpenAPI Operations should be included from this input.
 
 ### operationSelection Type
 
-`object` ([OperationSelection](configuration-definitions-operationselection.md))
+`object` ([OperationSelection](configuration-definitions-operationselection))
 
 ## pathModification
 
@@ -113,7 +113,7 @@ For this input, you can perform these modifications to its paths elements.
 
 *   is optional
 
-*   Type: `object` ([PathModification](configuration-definitions-pathmodification.md))
+*   Type: `object` ([PathModification](configuration-definitions-pathmodification))
 
 *   cannot be null
 
@@ -121,4 +121,4 @@ For this input, you can perform these modifications to its paths elements.
 
 ### pathModification Type
 
-`object` ([PathModification](configuration-definitions-pathmodification.md))
+`object` ([PathModification](configuration-definitions-pathmodification))
