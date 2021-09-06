@@ -68,244 +68,6 @@ in YAML format, otherwise, it will be output in JSON format.
 
 # Configuration Definitions
 
-## Definitions group ConfigurationInputFromFile
-
-Reference this group by using
-
-```json
-{"$ref":"https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile"}
-```
-
-| Property                                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                             |
-| :---------------------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [description](#description)               | `object` | Optional | cannot be null | [Configuration](configuration-definitions-descriptionmergebehaviour "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/description")                             |
-| [disputePrefix](#disputeprefix)           | `string` | Optional | cannot be null | [Configuration](configuration-definitions-configurationinputfromfile-properties-disputeprefix "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/disputePrefix") |
-| [inputFile](#inputfile)                   | `string` | Required | cannot be null | [Configuration](configuration-definitions-configurationinputfromfile-properties-inputfile "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/inputFile")         |
-| [operationSelection](#operationselection) | `object` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/operationSelection")                             |
-| [pathModification](#pathmodification)     | `object` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/pathModification")                                 |
-
-### description
-
-This configuration setting lets you configure how the info.description from this OpenAPI file will be merged
-into the final resulting OpenAPI file
-
-`description`
-
-*   is optional
-
-*   Type: `object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
-
-*   cannot be null
-
-*   defined in: [Configuration](configuration-definitions-descriptionmergebehaviour "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/description")
-
-#### description Type
-
-`object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
-
-### disputePrefix
-
-The prefix that will be used in the event of a conflict of two definition names.
-
-`disputePrefix`
-
-*   is optional
-
-*   Type: `string` ([disputePrefix](configuration-definitions-configurationinputfromfile-properties-disputeprefix))
-
-*   cannot be null
-
-*   defined in: [Configuration](configuration-definitions-configurationinputfromfile-properties-disputeprefix "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/disputePrefix")
-
-#### disputePrefix Type
-
-`string` ([disputePrefix](configuration-definitions-configurationinputfromfile-properties-disputeprefix))
-
-#### disputePrefix Constraints
-
-**minimum length**: the minimum number of characters for this string is: `1`
-
-### inputFile
-
-The path to the input OpenAPI Schema that will be merged.
-
-`inputFile`
-
-*   is required
-
-*   Type: `string` ([inputFile](configuration-definitions-configurationinputfromfile-properties-inputfile))
-
-*   cannot be null
-
-*   defined in: [Configuration](configuration-definitions-configurationinputfromfile-properties-inputfile "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/inputFile")
-
-#### inputFile Type
-
-`string` ([inputFile](configuration-definitions-configurationinputfromfile-properties-inputfile))
-
-#### inputFile Constraints
-
-**minimum length**: the minimum number of characters for this string is: `1`
-
-### operationSelection
-
-Choose which OpenAPI Operations should be included from this input.
-
-`operationSelection`
-
-*   is optional
-
-*   Type: `object` ([OperationSelection](configuration-definitions-operationselection))
-
-*   cannot be null
-
-*   defined in: [Configuration](configuration-definitions-operationselection "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/operationSelection")
-
-#### operationSelection Type
-
-`object` ([OperationSelection](configuration-definitions-operationselection))
-
-### pathModification
-
-For this input, you can perform these modifications to its paths elements.
-
-`pathModification`
-
-*   is optional
-
-*   Type: `object` ([PathModification](configuration-definitions-pathmodification))
-
-*   cannot be null
-
-*   defined in: [Configuration](configuration-definitions-pathmodification "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/pathModification")
-
-#### pathModification Type
-
-`object` ([PathModification](configuration-definitions-pathmodification))
-
-## Definitions group ConfigurationInputFromUrl
-
-Reference this group by using
-
-```json
-{"$ref":"https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl"}
-```
-
-| Property                                    | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                           |
-| :------------------------------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [description](#description-1)               | `object` | Optional | cannot be null | [Configuration](configuration-definitions-descriptionmergebehaviour "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/description")                            |
-| [disputePrefix](#disputeprefix-1)           | `string` | Optional | cannot be null | [Configuration](configuration-definitions-configurationinputfromurl-properties-disputeprefix "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/disputePrefix") |
-| [inputURL](#inputurl)                       | `string` | Required | cannot be null | [Configuration](configuration-definitions-configurationinputfromurl-properties-inputurl "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/inputURL")           |
-| [operationSelection](#operationselection-1) | `object` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection")                            |
-| [pathModification](#pathmodification-1)     | `object` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification")                                |
-
-### description
-
-This configuration setting lets you configure how the info.description from this OpenAPI file will be merged
-into the final resulting OpenAPI file
-
-`description`
-
-*   is optional
-
-*   Type: `object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
-
-*   cannot be null
-
-*   defined in: [Configuration](configuration-definitions-descriptionmergebehaviour "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/description")
-
-#### description Type
-
-`object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
-
-### disputePrefix
-
-The prefix that will be used in the event of a conflict of two definition names.
-
-`disputePrefix`
-
-*   is optional
-
-*   Type: `string` ([disputePrefix](configuration-definitions-configurationinputfromurl-properties-disputeprefix))
-
-*   cannot be null
-
-*   defined in: [Configuration](configuration-definitions-configurationinputfromurl-properties-disputeprefix "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/disputePrefix")
-
-#### disputePrefix Type
-
-`string` ([disputePrefix](configuration-definitions-configurationinputfromurl-properties-disputeprefix))
-
-#### disputePrefix Constraints
-
-**minimum length**: the minimum number of characters for this string is: `1`
-
-### inputURL
-
-The input url that we should load our configuration file from.
-
-`inputURL`
-
-*   is required
-
-*   Type: `string` ([inputURL](configuration-definitions-configurationinputfromurl-properties-inputurl))
-
-*   cannot be null
-
-*   defined in: [Configuration](configuration-definitions-configurationinputfromurl-properties-inputurl "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/inputURL")
-
-#### inputURL Type
-
-`string` ([inputURL](configuration-definitions-configurationinputfromurl-properties-inputurl))
-
-#### inputURL Constraints
-
-**pattern**: the string must match the following regular expression: 
-
-```regexp
-^https?://
-```
-
-[try pattern](https://regexr.com/?expression=%5Ehttps%3F%3A%2F%2F "try regular expression with regexr.com")
-
-**URI**: the string must be a URI, according to [RFC 3986](https://tools.ietf.org/html/rfc3986 "check the specification")
-
-### operationSelection
-
-Choose which OpenAPI Operations should be included from this input.
-
-`operationSelection`
-
-*   is optional
-
-*   Type: `object` ([OperationSelection](configuration-definitions-operationselection))
-
-*   cannot be null
-
-*   defined in: [Configuration](configuration-definitions-operationselection "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection")
-
-#### operationSelection Type
-
-`object` ([OperationSelection](configuration-definitions-operationselection))
-
-### pathModification
-
-For this input, you can perform these modifications to its paths elements.
-
-`pathModification`
-
-*   is optional
-
-*   Type: `object` ([PathModification](configuration-definitions-pathmodification))
-
-*   cannot be null
-
-*   defined in: [Configuration](configuration-definitions-pathmodification "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification")
-
-#### pathModification Type
-
-`object` ([PathModification](configuration-definitions-pathmodification))
-
 ## Definitions group DescriptionMergeBehaviour
 
 Reference this group by using
@@ -420,6 +182,125 @@ The value of the included title.
 `string` ([value](configuration-definitions-descriptiontitle-properties-value))
 
 #### value Constraints
+
+**minimum length**: the minimum number of characters for this string is: `1`
+
+## Definitions group Dispute
+
+Reference this group by using
+
+```json
+{"$ref":"https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/Dispute"}
+```
+
+| Property | Type | Required | Nullable | Defined by |
+| :------- | :--- | :------- | :------- | :--------- |
+
+## Definitions group DisputePrefix
+
+Reference this group by using
+
+```json
+{"$ref":"https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputePrefix"}
+```
+
+| Property                    | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                               |
+| :-------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [alwaysApply](#alwaysapply) | `boolean` | Optional | cannot be null | [Configuration](configuration-definitions-disputeprefix-properties-alwaysapply "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputePrefix/properties/alwaysApply") |
+| [prefix](#prefix)           | `string`  | Required | cannot be null | [Configuration](configuration-definitions-disputeprefix-properties-prefix "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputePrefix/properties/prefix")           |
+
+### alwaysApply
+
+If this is set to true, then this prefix will always be applied to every Schema, even if there is no dispute
+for that particular schema. This may prevent the deduplication of common schemas from different OpenApi files.
+
+`alwaysApply`
+
+*   is optional
+
+*   Type: `boolean` ([alwaysApply](configuration-definitions-disputeprefix-properties-alwaysapply))
+
+*   cannot be null
+
+*   defined in: [Configuration](configuration-definitions-disputeprefix-properties-alwaysapply "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputePrefix/properties/alwaysApply")
+
+#### alwaysApply Type
+
+`boolean` ([alwaysApply](configuration-definitions-disputeprefix-properties-alwaysapply))
+
+### prefix
+
+The prefix to use when a schema is in dispute.
+
+`prefix`
+
+*   is required
+
+*   Type: `string` ([prefix](configuration-definitions-disputeprefix-properties-prefix))
+
+*   cannot be null
+
+*   defined in: [Configuration](configuration-definitions-disputeprefix-properties-prefix "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputePrefix/properties/prefix")
+
+#### prefix Type
+
+`string` ([prefix](configuration-definitions-disputeprefix-properties-prefix))
+
+#### prefix Constraints
+
+**minimum length**: the minimum number of characters for this string is: `1`
+
+## Definitions group DisputeSuffix
+
+Reference this group by using
+
+```json
+{"$ref":"https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputeSuffix"}
+```
+
+| Property                      | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                               |
+| :---------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [alwaysApply](#alwaysapply-1) | `boolean` | Optional | cannot be null | [Configuration](configuration-definitions-disputesuffix-properties-alwaysapply "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputeSuffix/properties/alwaysApply") |
+| [suffix](#suffix)             | `string`  | Required | cannot be null | [Configuration](configuration-definitions-disputesuffix-properties-suffix "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputeSuffix/properties/suffix")           |
+
+### alwaysApply
+
+If this is set to true, then this prefix will always be applied to every Schema, even if there is no dispute
+for that particular schema. This may prevent the deduplication of common schemas from different OpenApi files.
+
+`alwaysApply`
+
+*   is optional
+
+*   Type: `boolean` ([alwaysApply](configuration-definitions-disputesuffix-properties-alwaysapply))
+
+*   cannot be null
+
+*   defined in: [Configuration](configuration-definitions-disputesuffix-properties-alwaysapply "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputeSuffix/properties/alwaysApply")
+
+#### alwaysApply Type
+
+`boolean` ([alwaysApply](configuration-definitions-disputesuffix-properties-alwaysapply))
+
+### suffix
+
+The suffix to use when a schema is in dispute.
+
+`suffix`
+
+*   is required
+
+*   Type: `string` ([suffix](configuration-definitions-disputesuffix-properties-suffix))
+
+*   cannot be null
+
+*   defined in: [Configuration](configuration-definitions-disputesuffix-properties-suffix "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputeSuffix/properties/suffix")
+
+#### suffix Type
+
+`string` ([suffix](configuration-definitions-disputesuffix-properties-suffix))
+
+#### suffix Constraints
 
 **minimum length**: the minimum number of characters for this string is: `1`
 

@@ -16,6 +16,10 @@ merged type ([Details](configuration-properties-inputs-items))
 
 any of
 
-*   [ConfigurationInputFromFile](configuration-definitions-configurationinputfromfile "check type definition")
+*   [Untitled object in Configuration](configuration-properties-inputs-items-anyof-0 "check type definition")
 
-*   [ConfigurationInputFromUrl](configuration-definitions-configurationinputfromurl "check type definition")
+*   [Untitled object in Configuration](configuration-properties-inputs-items-anyof-1 "check type definition")
+
+*   [Untitled object in Configuration](configuration-properties-inputs-items-anyof-2 "check type definition")
+
+*   [Untitled object in Configuration](configuration-properties-inputs-items-anyof-3 "check type definition")

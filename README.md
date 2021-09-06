@@ -8,17 +8,25 @@
 
 ### Objects
 
-*   [ConfigurationInputFromFile](./configuration-definitions-configurationinputfromfile "A single Configuration input from a File") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile`
-
-*   [ConfigurationInputFromUrl](./configuration-definitions-configurationinputfromurl "A single Configuration input from a URL") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl`
-
 *   [DescriptionMergeBehaviour](./configuration-definitions-descriptionmergebehaviour) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionMergeBehaviour`
 
 *   [DescriptionTitle](./configuration-definitions-descriptiontitle) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle`
 
+*   [DisputePrefix](./configuration-definitions-disputeprefix) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputePrefix`
+
+*   [DisputeSuffix](./configuration-definitions-disputesuffix) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputeSuffix`
+
 *   [OperationSelection](./configuration-definitions-operationselection) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection`
 
 *   [PathModification](./configuration-definitions-pathmodification) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification`
+
+*   [Untitled object in Configuration](./configuration-properties-inputs-items-anyof-0) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs/items/anyOf/0`
+
+*   [Untitled object in Configuration](./configuration-properties-inputs-items-anyof-1) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs/items/anyOf/1`
+
+*   [Untitled object in Configuration](./configuration-properties-inputs-items-anyof-2) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs/items/anyOf/2`
+
+*   [Untitled object in Configuration](./configuration-properties-inputs-items-anyof-3) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs/items/anyOf/3`
 
 ### Arrays
 

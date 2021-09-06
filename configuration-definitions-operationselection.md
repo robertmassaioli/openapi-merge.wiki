@@ -1,7 +1,7 @@
 # OperationSelection Schema
 
 ```txt
-https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs/items/anyOf/3/properties/operationSelection
 ```
 
 Choose which OpenAPI Operations should be included from this input.

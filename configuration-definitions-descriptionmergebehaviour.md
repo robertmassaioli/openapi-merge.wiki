@@ -1,7 +1,7 @@
 # DescriptionMergeBehaviour Schema
 
 ```txt
-https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/description
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs/items/anyOf/3/properties/description
 ```
 
 This configuration setting lets you configure how the info.description from this OpenAPI file will be merged

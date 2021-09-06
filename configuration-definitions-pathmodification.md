@@ -1,7 +1,7 @@
 # PathModification Schema
 
 ```txt
-https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs/items/anyOf/3/properties/pathModification
 ```
 
 For this input, you can perform these modifications to its paths elements.
