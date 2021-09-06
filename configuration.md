@@ -1,7 +1,7 @@
 # Configuration Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts
 ```
 
 The Configuration file for the OpenAPI Merge CLI Tool.
@@ -16,10 +16,10 @@ The Configuration file for the OpenAPI Merge CLI Tool.
 
 # Configuration Properties
 
-| Property          | Type     | Required | Nullable       | Defined by                                                                                                                    |
-| :---------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------- |
-| [inputs](#inputs) | `array`  | Required | cannot be null | [Configuration](configuration-properties-inputs.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/properties/inputs") |
-| [output](#output) | `string` | Required | cannot be null | [Configuration](configuration-properties-output.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/properties/output") |
+| Property          | Type     | Required | Nullable       | Defined by                                                                                                                                                                 |
+| :---------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [inputs](#inputs) | `array`  | Required | cannot be null | [Configuration](configuration-properties-inputs.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs") |
+| [output](#output) | `string` | Required | cannot be null | [Configuration](configuration-properties-output.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/output") |
 
 ## inputs
 
@@ -33,7 +33,7 @@ The input items for the merge algorithm. You must provide at least one.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-properties-inputs.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/properties/inputs")
+*   defined in: [Configuration](configuration-properties-inputs.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs")
 
 ### inputs Type
 
@@ -56,7 +56,7 @@ in YAML format, otherwise, it will be output in JSON format.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-properties-output.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/properties/output")
+*   defined in: [Configuration](configuration-properties-output.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/output")
 
 ### output Type
 
@@ -73,16 +73,16 @@ in YAML format, otherwise, it will be output in JSON format.
 Reference this group by using
 
 ```json
-{"$ref":"https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile"}
+{"$ref":"https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile"}
 ```
 
-| Property                                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                |
-| :---------------------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [description](#description)               | `object` | Optional | cannot be null | [Configuration](configuration-definitions-descriptionmergebehaviour.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile/properties/description")                             |
-| [disputePrefix](#disputeprefix)           | `string` | Optional | cannot be null | [Configuration](configuration-definitions-configurationinputfromfile-properties-disputeprefix.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile/properties/disputePrefix") |
-| [inputFile](#inputfile)                   | `string` | Required | cannot be null | [Configuration](configuration-definitions-configurationinputfromfile-properties-inputfile.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile/properties/inputFile")         |
-| [operationSelection](#operationselection) | `object` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile/properties/operationSelection")                             |
-| [pathModification](#pathmodification)     | `object` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile/properties/pathModification")                                 |
+| Property                                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                             |
+| :---------------------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [description](#description)               | `object` | Optional | cannot be null | [Configuration](configuration-definitions-descriptionmergebehaviour.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/description")                             |
+| [disputePrefix](#disputeprefix)           | `string` | Optional | cannot be null | [Configuration](configuration-definitions-configurationinputfromfile-properties-disputeprefix.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/disputePrefix") |
+| [inputFile](#inputfile)                   | `string` | Required | cannot be null | [Configuration](configuration-definitions-configurationinputfromfile-properties-inputfile.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/inputFile")         |
+| [operationSelection](#operationselection) | `object` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/operationSelection")                             |
+| [pathModification](#pathmodification)     | `object` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/pathModification")                                 |
 
 ### description
 
@@ -97,7 +97,7 @@ into the final resulting OpenAPI file
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-descriptionmergebehaviour.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile/properties/description")
+*   defined in: [Configuration](configuration-definitions-descriptionmergebehaviour.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/description")
 
 #### description Type
 
@@ -115,7 +115,7 @@ The prefix that will be used in the event of a conflict of two definition names.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-configurationinputfromfile-properties-disputeprefix.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile/properties/disputePrefix")
+*   defined in: [Configuration](configuration-definitions-configurationinputfromfile-properties-disputeprefix.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/disputePrefix")
 
 #### disputePrefix Type
 
@@ -137,7 +137,7 @@ The path to the input OpenAPI Schema that will be merged.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-configurationinputfromfile-properties-inputfile.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile/properties/inputFile")
+*   defined in: [Configuration](configuration-definitions-configurationinputfromfile-properties-inputfile.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/inputFile")
 
 #### inputFile Type
 
@@ -159,7 +159,7 @@ Choose which OpenAPI Operations should be included from this input.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-operationselection.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile/properties/operationSelection")
+*   defined in: [Configuration](configuration-definitions-operationselection.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/operationSelection")
 
 #### operationSelection Type
 
@@ -177,7 +177,7 @@ For this input, you can perform these modifications to its paths elements.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-pathmodification.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile/properties/pathModification")
+*   defined in: [Configuration](configuration-definitions-pathmodification.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/pathModification")
 
 #### pathModification Type
 
@@ -188,16 +188,16 @@ For this input, you can perform these modifications to its paths elements.
 Reference this group by using
 
 ```json
-{"$ref":"https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl"}
+{"$ref":"https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl"}
 ```
 
-| Property                                    | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                              |
-| :------------------------------------------ | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [description](#description-1)               | `object` | Optional | cannot be null | [Configuration](configuration-definitions-descriptionmergebehaviour.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/description")                            |
-| [disputePrefix](#disputeprefix-1)           | `string` | Optional | cannot be null | [Configuration](configuration-definitions-configurationinputfromurl-properties-disputeprefix.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/disputePrefix") |
-| [inputURL](#inputurl)                       | `string` | Required | cannot be null | [Configuration](configuration-definitions-configurationinputfromurl-properties-inputurl.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/inputURL")           |
-| [operationSelection](#operationselection-1) | `object` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection")                            |
-| [pathModification](#pathmodification-1)     | `object` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification")                                |
+| Property                                    | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                           |
+| :------------------------------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [description](#description-1)               | `object` | Optional | cannot be null | [Configuration](configuration-definitions-descriptionmergebehaviour.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/description")                            |
+| [disputePrefix](#disputeprefix-1)           | `string` | Optional | cannot be null | [Configuration](configuration-definitions-configurationinputfromurl-properties-disputeprefix.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/disputePrefix") |
+| [inputURL](#inputurl)                       | `string` | Required | cannot be null | [Configuration](configuration-definitions-configurationinputfromurl-properties-inputurl.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/inputURL")           |
+| [operationSelection](#operationselection-1) | `object` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection")                            |
+| [pathModification](#pathmodification-1)     | `object` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification")                                |
 
 ### description
 
@@ -212,7 +212,7 @@ into the final resulting OpenAPI file
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-descriptionmergebehaviour.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/description")
+*   defined in: [Configuration](configuration-definitions-descriptionmergebehaviour.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/description")
 
 #### description Type
 
@@ -230,7 +230,7 @@ The prefix that will be used in the event of a conflict of two definition names.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-configurationinputfromurl-properties-disputeprefix.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/disputePrefix")
+*   defined in: [Configuration](configuration-definitions-configurationinputfromurl-properties-disputeprefix.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/disputePrefix")
 
 #### disputePrefix Type
 
@@ -252,7 +252,7 @@ The input url that we should load our configuration file from.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-configurationinputfromurl-properties-inputurl.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/inputURL")
+*   defined in: [Configuration](configuration-definitions-configurationinputfromurl-properties-inputurl.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/inputURL")
 
 #### inputURL Type
 
@@ -282,7 +282,7 @@ Choose which OpenAPI Operations should be included from this input.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-operationselection.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection")
+*   defined in: [Configuration](configuration-definitions-operationselection.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection")
 
 #### operationSelection Type
 
@@ -300,7 +300,7 @@ For this input, you can perform these modifications to its paths elements.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-pathmodification.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification")
+*   defined in: [Configuration](configuration-definitions-pathmodification.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification")
 
 #### pathModification Type
 
@@ -311,13 +311,13 @@ For this input, you can perform these modifications to its paths elements.
 Reference this group by using
 
 ```json
-{"$ref":"https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionMergeBehaviour"}
+{"$ref":"https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionMergeBehaviour"}
 ```
 
-| Property          | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                |
-| :---------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [append](#append) | `boolean` | Required | cannot be null | [Configuration](configuration-definitions-descriptionmergebehaviour-properties-append.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionMergeBehaviour/properties/append") |
-| [title](#title)   | `object`  | Optional | cannot be null | [Configuration](configuration-definitions-descriptiontitle.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionMergeBehaviour/properties/title")                             |
+| Property          | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                             |
+| :---------------- | :-------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [append](#append) | `boolean` | Required | cannot be null | [Configuration](configuration-definitions-descriptionmergebehaviour-properties-append.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionMergeBehaviour/properties/append") |
+| [title](#title)   | `object`  | Optional | cannot be null | [Configuration](configuration-definitions-descriptiontitle.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionMergeBehaviour/properties/title")                             |
 
 ### append
 
@@ -331,7 +331,7 @@ Wether or not the description for this OpenAPI file will be merged into the desc
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-descriptionmergebehaviour-properties-append.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionMergeBehaviour/properties/append")
+*   defined in: [Configuration](configuration-definitions-descriptionmergebehaviour-properties-append.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionMergeBehaviour/properties/append")
 
 #### append Type
 
@@ -349,7 +349,7 @@ You may optionally include a Markdown Title to demarcate this particular section
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-descriptiontitle.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionMergeBehaviour/properties/title")
+*   defined in: [Configuration](configuration-definitions-descriptiontitle.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionMergeBehaviour/properties/title")
 
 #### title Type
 
@@ -360,13 +360,13 @@ You may optionally include a Markdown Title to demarcate this particular section
 Reference this group by using
 
 ```json
-{"$ref":"https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionTitle"}
+{"$ref":"https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle"}
 ```
 
-| Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                          |
-| :---------------------------- | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [headingLevel](#headinglevel) | `number` | Optional | cannot be null | [Configuration](configuration-definitions-descriptiontitle-properties-headinglevel.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionTitle/properties/headingLevel") |
-| [value](#value)               | `string` | Required | cannot be null | [Configuration](configuration-definitions-descriptiontitle-properties-value.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionTitle/properties/value")               |
+| Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                       |
+| :---------------------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [headingLevel](#headinglevel) | `number` | Optional | cannot be null | [Configuration](configuration-definitions-descriptiontitle-properties-headinglevel.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/headingLevel") |
+| [value](#value)               | `string` | Required | cannot be null | [Configuration](configuration-definitions-descriptiontitle-properties-value.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/value")               |
 
 ### headingLevel
 
@@ -381,7 +381,7 @@ in Markdown format.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-descriptiontitle-properties-headinglevel.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionTitle/properties/headingLevel")
+*   defined in: [Configuration](configuration-definitions-descriptiontitle-properties-headinglevel.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/headingLevel")
 
 #### headingLevel Type
 
@@ -413,7 +413,7 @@ The value of the included title.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-descriptiontitle-properties-value.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionTitle/properties/value")
+*   defined in: [Configuration](configuration-definitions-descriptiontitle-properties-value.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/value")
 
 #### value Type
 
@@ -428,13 +428,13 @@ The value of the included title.
 Reference this group by using
 
 ```json
-{"$ref":"https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/OperationSelection"}
+{"$ref":"https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection"}
 ```
 
-| Property                    | Type    | Required | Nullable       | Defined by                                                                                                                                                                                            |
-| :-------------------------- | :------ | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [excludeTags](#excludetags) | `array` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection-properties-excludetags.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/OperationSelection/properties/excludeTags") |
-| [includeTags](#includetags) | `array` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection-properties-includetags.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/OperationSelection/properties/includeTags") |
+| Property                    | Type    | Required | Nullable       | Defined by                                                                                                                                                                                                                                         |
+| :-------------------------- | :------ | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [excludeTags](#excludetags) | `array` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection-properties-excludetags.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags") |
+| [includeTags](#includetags) | `array` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection-properties-includetags.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags") |
 
 ### excludeTags
 
@@ -449,7 +449,7 @@ an includeTag and an excludeTag then it will be excluded; exclusion takes preced
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-operationselection-properties-excludetags.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/OperationSelection/properties/excludeTags")
+*   defined in: [Configuration](configuration-definitions-operationselection-properties-excludetags.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags")
 
 #### excludeTags Type
 
@@ -468,7 +468,7 @@ an includeTag and an excludeTag then it will be excluded; exclusion takes preced
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-operationselection-properties-includetags.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/OperationSelection/properties/includeTags")
+*   defined in: [Configuration](configuration-definitions-operationselection-properties-includetags.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags")
 
 #### includeTags Type
 
@@ -479,13 +479,13 @@ an includeTag and an excludeTag then it will be excluded; exclusion takes preced
 Reference this group by using
 
 ```json
-{"$ref":"https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/PathModification"}
+{"$ref":"https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification"}
 ```
 
-| Property                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                      |
-| :------------------------ | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [prepend](#prepend)       | `string` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification-properties-prepend.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/PathModification/properties/prepend")       |
-| [stripStart](#stripstart) | `string` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification-properties-stripstart.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/PathModification/properties/stripStart") |
+| Property                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                   |
+| :------------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [prepend](#prepend)       | `string` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification-properties-prepend.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification/properties/prepend")       |
+| [stripStart](#stripstart) | `string` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification-properties-stripstart.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification/properties/stripStart") |
 
 ### prepend
 
@@ -499,7 +499,7 @@ Append these characters to the start of the paths for this input. Will run after
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-pathmodification-properties-prepend.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/PathModification/properties/prepend")
+*   defined in: [Configuration](configuration-definitions-pathmodification-properties-prepend.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification/properties/prepend")
 
 #### prepend Type
 
@@ -521,7 +521,7 @@ If a path starts with these characters, then stip them from the beginning of the
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-pathmodification-properties-stripstart.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/PathModification/properties/stripStart")
+*   defined in: [Configuration](configuration-definitions-pathmodification-properties-stripstart.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification/properties/stripStart")
 
 #### stripStart Type
 

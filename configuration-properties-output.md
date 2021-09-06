@@ -1,7 +1,7 @@
 # output Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/properties/output
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/output
 ```
 
 The output file to put the results in. If you use the .yml or .yaml extension then the schema will be output

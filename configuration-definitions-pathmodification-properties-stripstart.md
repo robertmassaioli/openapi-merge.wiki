@@ -1,7 +1,7 @@
 # stripStart Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/PathModification/properties/stripStart
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification/properties/stripStart
 ```
 
 If a path starts with these characters, then stip them from the beginning of the path. Will run before prepend.

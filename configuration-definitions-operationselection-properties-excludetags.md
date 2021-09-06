@@ -1,7 +1,7 @@
 # excludeTags Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/OperationSelection/properties/excludeTags
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags
 ```
 
 Any Operation that has any one of these tags will be excluded from the final result. If a single Operation contains

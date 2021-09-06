@@ -1,7 +1,7 @@
 # Untitled undefined type in Configuration Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/properties/inputs/items
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs/items
 ```
 
 

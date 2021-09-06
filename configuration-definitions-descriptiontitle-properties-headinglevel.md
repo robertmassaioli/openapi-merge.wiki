@@ -1,7 +1,7 @@
 # headingLevel Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionTitle/properties/headingLevel
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/headingLevel
 ```
 
 What heading level this heading will be at: from h1 through to h6. The default value is 1 and will create h1 elements

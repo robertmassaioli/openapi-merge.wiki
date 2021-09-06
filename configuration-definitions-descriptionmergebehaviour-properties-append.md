@@ -1,7 +1,7 @@
 # append Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionMergeBehaviour/properties/append
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionMergeBehaviour/properties/append
 ```
 
 Wether or not the description for this OpenAPI file will be merged into the description of the final file.

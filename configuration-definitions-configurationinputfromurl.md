@@ -1,7 +1,7 @@
 # ConfigurationInputFromUrl Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/properties/inputs/items/anyOf/1
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs/items/anyOf/1
 ```
 
 A single Configuration input from a URL
@@ -16,13 +16,13 @@ A single Configuration input from a URL
 
 # 1 Properties
 
-| Property                                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                              |
-| :---------------------------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [description](#description)               | `object` | Optional | cannot be null | [Configuration](configuration-definitions-descriptionmergebehaviour.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/description")                            |
-| [disputePrefix](#disputeprefix)           | `string` | Optional | cannot be null | [Configuration](configuration-definitions-configurationinputfromurl-properties-disputeprefix.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/disputePrefix") |
-| [inputURL](#inputurl)                     | `string` | Required | cannot be null | [Configuration](configuration-definitions-configurationinputfromurl-properties-inputurl.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/inputURL")           |
-| [operationSelection](#operationselection) | `object` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection")                            |
-| [pathModification](#pathmodification)     | `object` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification")                                |
+| Property                                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                           |
+| :---------------------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [description](#description)               | `object` | Optional | cannot be null | [Configuration](configuration-definitions-descriptionmergebehaviour.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/description")                            |
+| [disputePrefix](#disputeprefix)           | `string` | Optional | cannot be null | [Configuration](configuration-definitions-configurationinputfromurl-properties-disputeprefix.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/disputePrefix") |
+| [inputURL](#inputurl)                     | `string` | Required | cannot be null | [Configuration](configuration-definitions-configurationinputfromurl-properties-inputurl.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/inputURL")           |
+| [operationSelection](#operationselection) | `object` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection")                            |
+| [pathModification](#pathmodification)     | `object` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification")                                |
 
 ## description
 
@@ -37,7 +37,7 @@ into the final resulting OpenAPI file
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-descriptionmergebehaviour.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/description")
+*   defined in: [Configuration](configuration-definitions-descriptionmergebehaviour.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/description")
 
 ### description Type
 
@@ -55,7 +55,7 @@ The prefix that will be used in the event of a conflict of two definition names.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-configurationinputfromurl-properties-disputeprefix.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/disputePrefix")
+*   defined in: [Configuration](configuration-definitions-configurationinputfromurl-properties-disputeprefix.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/disputePrefix")
 
 ### disputePrefix Type
 
@@ -77,7 +77,7 @@ The input url that we should load our configuration file from.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-configurationinputfromurl-properties-inputurl.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/inputURL")
+*   defined in: [Configuration](configuration-definitions-configurationinputfromurl-properties-inputurl.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/inputURL")
 
 ### inputURL Type
 
@@ -107,7 +107,7 @@ Choose which OpenAPI Operations should be included from this input.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-operationselection.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection")
+*   defined in: [Configuration](configuration-definitions-operationselection.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection")
 
 ### operationSelection Type
 
@@ -125,7 +125,7 @@ For this input, you can perform these modifications to its paths elements.
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-pathmodification.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification")
+*   defined in: [Configuration](configuration-definitions-pathmodification.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification")
 
 ### pathModification Type
 

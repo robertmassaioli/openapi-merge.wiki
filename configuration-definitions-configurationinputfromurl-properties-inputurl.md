@@ -1,7 +1,7 @@
 # inputURL Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/inputURL
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/inputURL
 ```
 
 The input url that we should load our configuration file from.

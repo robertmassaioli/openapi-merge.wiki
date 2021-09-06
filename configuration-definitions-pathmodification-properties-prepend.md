@@ -1,7 +1,7 @@
 # prepend Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/PathModification/properties/prepend
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification/properties/prepend
 ```
 
 Append these characters to the start of the paths for this input. Will run after stripStart.

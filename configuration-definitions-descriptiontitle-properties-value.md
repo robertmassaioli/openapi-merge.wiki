@@ -1,7 +1,7 @@
 # value Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/DescriptionTitle/properties/value
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle/properties/value
 ```
 
 The value of the included title.

@@ -1,7 +1,7 @@
 # inputFile Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile/properties/inputFile
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/inputFile
 ```
 
 The path to the input OpenAPI Schema that will be merged.

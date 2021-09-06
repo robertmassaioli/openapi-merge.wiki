@@ -1,7 +1,7 @@
 # inputs Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/properties/inputs
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/properties/inputs
 ```
 
 The input items for the merge algorithm. You must provide at least one.

@@ -1,7 +1,7 @@
 # disputePrefix Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromFile/properties/disputePrefix
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromFile/properties/disputePrefix
 ```
 
 The prefix that will be used in the event of a conflict of two definition names.

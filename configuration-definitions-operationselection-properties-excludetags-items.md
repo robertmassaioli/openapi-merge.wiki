@@ -1,7 +1,7 @@
 # Untitled string in Configuration Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/OperationSelection/properties/excludeTags/items
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags/items
 ```
 
 

@@ -1,7 +1,7 @@
 # includeTags Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/OperationSelection/properties/includeTags
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags
 ```
 
 Only Operatinos that have these tags will be taken from this OpenAPI file. If a single Operation contains

@@ -1,7 +1,7 @@
 # OperationSelection Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/operationSelection
 ```
 
 Choose which OpenAPI Operations should be included from this input.
@@ -16,10 +16,10 @@ Choose which OpenAPI Operations should be included from this input.
 
 # operationSelection Properties
 
-| Property                    | Type    | Required | Nullable       | Defined by                                                                                                                                                                                            |
-| :-------------------------- | :------ | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [excludeTags](#excludetags) | `array` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection-properties-excludetags.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/OperationSelection/properties/excludeTags") |
-| [includeTags](#includetags) | `array` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection-properties-includetags.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/OperationSelection/properties/includeTags") |
+| Property                    | Type    | Required | Nullable       | Defined by                                                                                                                                                                                                                                         |
+| :-------------------------- | :------ | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [excludeTags](#excludetags) | `array` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection-properties-excludetags.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags") |
+| [includeTags](#includetags) | `array` | Optional | cannot be null | [Configuration](configuration-definitions-operationselection-properties-includetags.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags") |
 
 ## excludeTags
 
@@ -34,7 +34,7 @@ an includeTag and an excludeTag then it will be excluded; exclusion takes preced
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-operationselection-properties-excludetags.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/OperationSelection/properties/excludeTags")
+*   defined in: [Configuration](configuration-definitions-operationselection-properties-excludetags.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/excludeTags")
 
 ### excludeTags Type
 
@@ -53,7 +53,7 @@ an includeTag and an excludeTag then it will be excluded; exclusion takes preced
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-operationselection-properties-includetags.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/OperationSelection/properties/includeTags")
+*   defined in: [Configuration](configuration-definitions-operationselection-properties-includetags.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection/properties/includeTags")
 
 ### includeTags Type
 

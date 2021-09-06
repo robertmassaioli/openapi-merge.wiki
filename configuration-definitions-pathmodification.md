@@ -1,7 +1,7 @@
 # PathModification Schema
 
 ```txt
-https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification
+https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/ConfigurationInputFromUrl/properties/pathModification
 ```
 
 For this input, you can perform these modifications to its paths elements.
@@ -16,10 +16,10 @@ For this input, you can perform these modifications to its paths elements.
 
 # pathModification Properties
 
-| Property                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                      |
-| :------------------------ | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [prepend](#prepend)       | `string` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification-properties-prepend.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/PathModification/properties/prepend")       |
-| [stripStart](#stripstart) | `string` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification-properties-stripstart.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/PathModification/properties/stripStart") |
+| Property                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                   |
+| :------------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [prepend](#prepend)       | `string` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification-properties-prepend.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification/properties/prepend")       |
+| [stripStart](#stripstart) | `string` | Optional | cannot be null | [Configuration](configuration-definitions-pathmodification-properties-stripstart.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification/properties/stripStart") |
 
 ## prepend
 
@@ -33,7 +33,7 @@ Append these characters to the start of the paths for this input. Will run after
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-pathmodification-properties-prepend.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/PathModification/properties/prepend")
+*   defined in: [Configuration](configuration-definitions-pathmodification-properties-prepend.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification/properties/prepend")
 
 ### prepend Type
 
@@ -55,7 +55,7 @@ If a path starts with these characters, then stip them from the beginning of the
 
 *   cannot be null
 
-*   defined in: [Configuration](configuration-definitions-pathmodification-properties-stripstart.md "https://rmdir.app/openapi-merge-cli/configuration.ts#/definitions/PathModification/properties/stripStart")
+*   defined in: [Configuration](configuration-definitions-pathmodification-properties-stripstart.md "https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/PathModification/properties/stripStart")
 
 ### stripStart Type
 
