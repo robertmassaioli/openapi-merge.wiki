@@ -30,6 +30,13 @@ any of
 
 ```json
 {
+  "alwaysApply": true,
+  "prefix": "SomePrefix"
+}
+```
+
+```json
+{
   "suffix": "Some suffix"
 }
 ```
@@ -37,6 +44,6 @@ any of
 ```json
 {
   "alwaysApply": true,
-  "prefix": "SomePrefix"
+  "suffix": "Some suffix"
 }
 ```

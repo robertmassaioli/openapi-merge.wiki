@@ -14,6 +14,28 @@ You may optionally include a Markdown Title to demarcate this particular section
 
 `object` ([DescriptionTitle](configuration-definitions-descriptiontitle))
 
+## title Examples
+
+```json
+{
+  "value": "Title 1"
+}
+```
+
+```json
+{
+  "headingLevel": 2,
+  "value": "Title Level 2"
+}
+```
+
+```json
+{
+  "headingLevel": 6,
+  "value": "Inperceptible title"
+}
+```
+
 # title Properties
 
 | Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                       |

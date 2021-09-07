@@ -15,6 +15,43 @@ into the final resulting OpenAPI file
 
 `object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
 
+## description Examples
+
+```json
+{
+  "append": true
+}
+```
+
+```json
+{
+  "append": true,
+  "title": {
+    "value": "Title 1"
+  }
+}
+```
+
+```json
+{
+  "append": true,
+  "title": {
+    "headingLevel": 2,
+    "value": "Title Level 2"
+  }
+}
+```
+
+```json
+{
+  "append": true,
+  "title": {
+    "headingLevel": 6,
+    "value": "Inperceptible title"
+  }
+}
+```
+
 # description Properties
 
 | Property          | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                             |
@@ -57,3 +94,25 @@ You may optionally include a Markdown Title to demarcate this particular section
 ### title Type
 
 `object` ([DescriptionTitle](configuration-definitions-descriptiontitle))
+
+### title Examples
+
+```json
+{
+  "value": "Title 1"
+}
+```
+
+```json
+{
+  "headingLevel": 2,
+  "value": "Title Level 2"
+}
+```
+
+```json
+{
+  "headingLevel": 6,
+  "value": "Inperceptible title"
+}
+```

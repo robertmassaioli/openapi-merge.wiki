@@ -17,3 +17,53 @@ an array of merged types ([Details](configuration-properties-inputs-items))
 ## inputs Constraints
 
 **minimum number of items**: the minimum number of items for this array is: `1`
+
+## inputs Examples
+
+```json
+[
+  {
+    "inputFile": "./swagger.json"
+  },
+  {
+    "inputURL": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json"
+  }
+]
+```
+
+```json
+[
+  {
+    "inputFile": "./swagger.json"
+  },
+  {
+    "inputURL": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json"
+  },
+  {
+    "description": {
+      "append": true,
+      "title": {
+        "headingLevel": 1,
+        "value": "My Swagger Description"
+      }
+    },
+    "dispute": {
+      "alwaysApply": true,
+      "suffix": "Model"
+    },
+    "inputFile": "./swagger.json",
+    "operationSelection": {
+      "excludeTags": [
+        "private"
+      ],
+      "includeTags": [
+        "public"
+      ]
+    },
+    "pathModification": {
+      "prepend": "/jira",
+      "stripStart": "/rest"
+    }
+  }
+]
+```

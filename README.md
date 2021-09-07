@@ -12,9 +12,9 @@
 
 *   [DescriptionTitle](./configuration-definitions-descriptiontitle) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DescriptionTitle`
 
-*   [DisputePrefix](./configuration-definitions-disputeprefix) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputePrefix`
+*   [DisputePrefix](./configuration-definitions-disputeprefix "A dispute with a configurable prefix") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputePrefix`
 
-*   [DisputeSuffix](./configuration-definitions-disputesuffix) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputeSuffix`
+*   [DisputeSuffix](./configuration-definitions-disputesuffix "A dispute with a configurable suffix") – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/DisputeSuffix`
 
 *   [OperationSelection](./configuration-definitions-operationselection) – `https://github.com/robertmassaioli/openapi-merge/blob/main/packages/openapi-merge-cli/src/data.ts#/definitions/OperationSelection`
 

@@ -43,6 +43,43 @@ into the final resulting OpenAPI file
 
 `object` ([DescriptionMergeBehaviour](configuration-definitions-descriptionmergebehaviour))
 
+### description Examples
+
+```json
+{
+  "append": true
+}
+```
+
+```json
+{
+  "append": true,
+  "title": {
+    "value": "Title 1"
+  }
+}
+```
+
+```json
+{
+  "append": true,
+  "title": {
+    "headingLevel": 2,
+    "value": "Title Level 2"
+  }
+}
+```
+
+```json
+{
+  "append": true,
+  "title": {
+    "headingLevel": 6,
+    "value": "Inperceptible title"
+  }
+}
+```
+
 ## dispute
 
 The dispute algorithm that should be used for this input.
@@ -77,6 +114,13 @@ any of
 
 ```json
 {
+  "alwaysApply": true,
+  "prefix": "SomePrefix"
+}
+```
+
+```json
+{
   "suffix": "Some suffix"
 }
 ```
@@ -84,7 +128,7 @@ any of
 ```json
 {
   "alwaysApply": true,
-  "prefix": "SomePrefix"
+  "suffix": "Some suffix"
 }
 ```
 
@@ -128,6 +172,35 @@ Choose which OpenAPI Operations should be included from this input.
 
 `object` ([OperationSelection](configuration-definitions-operationselection))
 
+### operationSelection Examples
+
+```json
+{
+  "includeTags": [
+    "include-this-tag-only"
+  ]
+}
+```
+
+```json
+{
+  "excludeTags": [
+    "exclude-these-tags"
+  ]
+}
+```
+
+```json
+{
+  "excludeTags": [
+    "filter-out-with-this-tag"
+  ],
+  "includeTags": [
+    "select-this-first"
+  ]
+}
+```
+
 ## pathModification
 
 For this input, you can perform these modifications to its paths elements.
@@ -145,3 +218,24 @@ For this input, you can perform these modifications to its paths elements.
 ### pathModification Type
 
 `object` ([PathModification](configuration-definitions-pathmodification))
+
+### pathModification Examples
+
+```json
+{
+  "stripStart": "Model"
+}
+```
+
+```json
+{
+  "prepend": "Model"
+}
+```
+
+```json
+{
+  "prepend": "Object",
+  "stripStart": "Jira"
+}
+```

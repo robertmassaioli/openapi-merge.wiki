@@ -43,6 +43,56 @@ an array of merged types ([Details](configuration-properties-inputs-items))
 
 **minimum number of items**: the minimum number of items for this array is: `1`
 
+### inputs Examples
+
+```json
+[
+  {
+    "inputFile": "./swagger.json"
+  },
+  {
+    "inputURL": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json"
+  }
+]
+```
+
+```json
+[
+  {
+    "inputFile": "./swagger.json"
+  },
+  {
+    "inputURL": "https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json"
+  },
+  {
+    "description": {
+      "append": true,
+      "title": {
+        "headingLevel": 1,
+        "value": "My Swagger Description"
+      }
+    },
+    "dispute": {
+      "alwaysApply": true,
+      "suffix": "Model"
+    },
+    "inputFile": "./swagger.json",
+    "operationSelection": {
+      "excludeTags": [
+        "private"
+      ],
+      "includeTags": [
+        "public"
+      ]
+    },
+    "pathModification": {
+      "prepend": "/jira",
+      "stripStart": "/rest"
+    }
+  }
+]
+```
+
 ## output
 
 The output file to put the results in. If you use the .yml or .yaml extension then the schema will be output
@@ -116,6 +166,28 @@ You may optionally include a Markdown Title to demarcate this particular section
 #### title Type
 
 `object` ([DescriptionTitle](configuration-definitions-descriptiontitle))
+
+#### title Examples
+
+```json
+{
+  "value": "Title 1"
+}
+```
+
+```json
+{
+  "headingLevel": 2,
+  "value": "Title Level 2"
+}
+```
+
+```json
+{
+  "headingLevel": 6,
+  "value": "Inperceptible title"
+}
+```
 
 ## Definitions group DescriptionTitle
 

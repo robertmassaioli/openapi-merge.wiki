@@ -14,6 +14,35 @@ Choose which OpenAPI Operations should be included from this input.
 
 `object` ([OperationSelection](configuration-definitions-operationselection))
 
+## operationSelection Examples
+
+```json
+{
+  "includeTags": [
+    "include-this-tag-only"
+  ]
+}
+```
+
+```json
+{
+  "excludeTags": [
+    "exclude-these-tags"
+  ]
+}
+```
+
+```json
+{
+  "excludeTags": [
+    "filter-out-with-this-tag"
+  ],
+  "includeTags": [
+    "select-this-first"
+  ]
+}
+```
+
 # operationSelection Properties
 
 | Property                    | Type    | Required | Nullable       | Defined by                                                                                                                                                                                                                                         |

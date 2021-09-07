@@ -14,6 +14,27 @@ For this input, you can perform these modifications to its paths elements.
 
 `object` ([PathModification](configuration-definitions-pathmodification))
 
+## pathModification Examples
+
+```json
+{
+  "stripStart": "Model"
+}
+```
+
+```json
+{
+  "prepend": "Model"
+}
+```
+
+```json
+{
+  "prepend": "Object",
+  "stripStart": "Jira"
+}
+```
+
 # pathModification Properties
 
 | Property                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                   |
