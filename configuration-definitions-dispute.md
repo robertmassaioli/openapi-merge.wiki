@@ -19,3 +19,24 @@ any of
 *   [DisputePrefix](configuration-definitions-disputeprefix "check type definition")
 
 *   [DisputeSuffix](configuration-definitions-disputesuffix "check type definition")
+
+## dispute Examples
+
+```json
+{
+  "prefix": "SomePrefix"
+}
+```
+
+```json
+{
+  "suffix": "Some suffix"
+}
+```
+
+```json
+{
+  "alwaysApply": true,
+  "prefix": "SomePrefix"
+}
+```

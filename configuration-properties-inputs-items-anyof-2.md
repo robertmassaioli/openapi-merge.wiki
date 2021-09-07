@@ -67,6 +67,27 @@ any of
 
 *   [DisputeSuffix](configuration-definitions-disputesuffix "check type definition")
 
+### dispute Examples
+
+```json
+{
+  "prefix": "SomePrefix"
+}
+```
+
+```json
+{
+  "suffix": "Some suffix"
+}
+```
+
+```json
+{
+  "alwaysApply": true,
+  "prefix": "SomePrefix"
+}
+```
+
 ## inputFile
 
 The path to the input OpenAPI Schema that will be merged.
